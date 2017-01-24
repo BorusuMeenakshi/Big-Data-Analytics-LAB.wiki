@@ -5,9 +5,7 @@
 
 ## Question:
 1) Problem Set-1 
-a) Draw a Software Architecture diagram and design workflow for the chimpanzee monitoring problem of the Problem Set 1 
-
-(PS-1).
+a) Draw a Software Architecture diagram and design workflow for the chimpanzee monitoring problem of the Problem Set 1 (PS-1).
 
 b) Write a pseudocode for the OddManOut problem of the Problem Set 1 (PS-1)
 
