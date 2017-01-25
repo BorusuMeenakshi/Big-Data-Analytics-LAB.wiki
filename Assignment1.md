@@ -40,3 +40,17 @@ Put the document with the pseudo code of question(1) under documentation directo
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/output2.png)
 
 2.
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/repclone.PNG)
+
+3.
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/issuescreated.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/issuesclosed.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/burndown1.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/burndown2.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/burndown3.PNG)
