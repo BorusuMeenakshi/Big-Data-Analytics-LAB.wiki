@@ -23,3 +23,20 @@ Put the document with the pseudo code of question(1) under documentation directo
 
 ## Description
 
+1 a)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/software%20architecture%20for%20chimp%20monitoring%20system.PNG)
+
+1 b)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/logic.png)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/instance1.png)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/output1.png)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/instance2.png)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB1/Documentation/output2.png)
+
+2.
