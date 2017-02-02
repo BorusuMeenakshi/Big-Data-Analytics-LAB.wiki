@@ -23,16 +23,13 @@ frequency of the words in the paragraph.
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Input.PNG)
 
-This is how the output is shown where the words and by side of the word is the number which shows the frequency of that
-
-word in the document.
+This is how the output is shown where the words and by side of the word is the number which shows the frequency of that word in the document.
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Output1.PNG)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Output2.PNG)
 
 This is the output obtained from the input document when we apply the sort by transformation in spark application. 
-
 Because of the sort by function, the output is shown in descending order.
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Output1_1.PNG)
@@ -44,7 +41,6 @@ The actions used are reduce, collect and saveastextfile in the spark application
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Reduce.PNG)
 
 The transformations used are map and flat map and sort by transformations. These are used for shuffling, reducing and 
-
 producing the final output. 
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Sort.PNG)
