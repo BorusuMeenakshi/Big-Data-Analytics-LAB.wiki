@@ -15,7 +15,7 @@ Write a spark program for the following Machine Learning Tasks. A group of prima
 ## Description
 
 For the given problem we build a linear regression model as follows with two parameters i.e. coefficient of location
-and coefficient of activity. So, basing on the coefficient values we iterate the model regressively until you find that the best model which predicts the test data with more precision. The no of iterations are made that many times until where comes a stage where classification matrix of current matrix is equal to classification matrix of previous iteration.
+and coefficient of activity. So, basing on the coefficient values we iterate the model regressively until you find that the best model which predicts the test data with more precision. The no of iterations are made that many times until where comes a stage where classification matrix of the current matrix is equal to classification matrix of the previous iteration.
 
 Continuously, regressing the data we have two coefficients as shown in the diagram. Two-thirds of data is used as training data and one-third of the data is used as test data. We have training and test errors as shown below. The test error is almost similar to training error rate which implies that we attained a suitable model for classifying our data aptly.
 
@@ -29,7 +29,11 @@ Continuously, regressing the data we have two coefficients as shown in the diagr
 
 ## Description
 
-This is finding the model using K-Means clustering and here we take the datasets and find the centroids for the data points. Basing on the distance of each point from the centroids chosen we classify the points into clusters. The 
+This is finding the model using K-Means clustering and here we take the datasets and find the centroids for the data points. Basing on the distance of each point from the centroids chosen we classify the points into clusters. The iterations are done until the clusters are correctly formed and clusters formed in the current iteration is same as 
+clusters formed in the previous iteration.
+
+The error and data sets are as shown below in the diagram. clustering on training data clusters are formed as
+shown in the diagram. There are two clusters formed in class 1 and class 2. This is all about k-mean regression model to given problem.
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/kmeans.png)
 
