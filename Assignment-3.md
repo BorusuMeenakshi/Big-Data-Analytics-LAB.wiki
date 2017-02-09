@@ -1,49 +1,16 @@
  **Class-id: 5**
 
 **Name:Borusu Vijaya lakshmi Meenakshi**
-# Lab Assignment-2
+# Lab Assignment-3
 
 ## Question:
 
 ##Spark Programming:
 
-Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions. Present your use case in map reduce paradigm as shown below (for word count)
+1. Write a spark program for the following Machine Learning Tasks. A group of primatologists wants to study the details of the daily movement, activities, and interactions of a group of 6 chimpanzees living on "chimp island" - a natural, though somewhat open habitat about 50 meters in diameter, bounded on all sides by water, in the San-Diego zoo. Since they don't want to sit all day every day recording the second-by second positions and activities of the chimps, they have come to you, a computer vision expert, for automated assistance. They are interested in both compiling statistics about the movement and location of individuals, and in the frequency and locations of different interactions and activities (feeding, sleeping, grooming, fighting, etc.) They are willing to help in labeling relevant activities, even to the point of answering a few hundred quick questions per day of data (what's she doing here?), but they don't want to sit through 24 hours of video to do it. Ultimately they want an automated database that they can use to find out how many hours a day chimp Jane sleeps and where, histogram preferred eating locations, obtain statistics on who grooms whom, etc.  1.Implement to build a linear regression model for selected two parameters for chimpanzee’s daily movement, activities and interaction. Define your own datasets. 2.Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets.
  
 # Description
 
-* It implements the word count of the paragraph as an input provided by the user.
-
-* It computes the frequency of words in the paragraph and they are represented in the word count and their frequency number.
-
-* It sorts out the frequency of numbers in the descending order and their list is shown accordingly in output 2.
-
-This is the input for the spark application. From this input, we map the words by using hash maps and also count the
-
-frequency of the words in the paragraph.
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Input.PNG)
-
-This is how the output is shown where the words and by side of the word is the number which shows the frequency of that word in the document.
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Output1.PNG)
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Output2.PNG)
-
-This is the output obtained from the input document when we apply the sort by transformation in spark application. 
-Because of the sort by function, the output is shown in descending order.
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Output1_1.PNG)
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Output2_1.PNG)
-
-The actions used are reduce, collect and saveastextfile in the spark application.
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Reduce.PNG)
-
-The transformations used are map and flat map and sort by transformations. These are used for shuffling, reducing and 
-producing the final output. 
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB2/documentation/Sort.PNG)
 
 
 
