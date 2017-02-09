@@ -47,21 +47,41 @@ shown in the diagram. There are two clusters formed in class 1 and class 2. This
 
 ## Description
 
+In this simple application we pass video as an input, divide the video into frames and Clarifai API basing on the knowledge it has annotates the frames accordingly with confidence values associated with each tag given to the frame.
+
+This is how the input video is given into the application!!
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/input.PNG)
+
+This is the output for the simple video annotation application that we have created!!
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/output.PNG)
 
+This is the mainframe1 output!! 
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/image0.PNG)
+
+This is the mainframe2 output!! 
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/image1.PNG)
 
+This is where we add in the clarifai API credentials so as that video annotations can be made from the sample input!!
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/keycred.PNG)
+
+This is summary of the mainframe 1 output!!
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/summary1.PNG)
 
+This is summary of the mainframe 2 output!!
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/summary2.PNG)
 
+When keyframeDetection is run the main keyframes in the video are segmented and stored as images as follows!!
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/keyframes.png)
+
+When ImageAnnotation is run the created keyframes are chosen and out of them main frames are picked up which are significantly different to that of other key frames present and these main frames are annotated and shown in the ouput!!
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/frames.png)
 
