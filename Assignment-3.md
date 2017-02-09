@@ -14,6 +14,9 @@ Write a spark program for the following Machine Learning Tasks. A group of prima
  
 ## Description
 
+For the given problem we build a linear regression model as follows with two parameters i.e. coefficient of location
+and coefficient of sleeping. 
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/linear.PNG)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/testtra1_in.PNG)
