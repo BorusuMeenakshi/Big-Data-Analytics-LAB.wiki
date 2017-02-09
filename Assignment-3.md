@@ -17,6 +17,8 @@ Write a spark program for the following Machine Learning Tasks. A group of prima
 For the given problem we build a linear regression model as follows with two parameters i.e. coefficient of location
 and coefficient of activity. So, basing on the coefficient values we iterate the model regressively until you find that the best model which predicts the test data with more precision. The no of iterations are made that many times until where comes a stage where classification matrix of current matrix is equal to classification matrix of previous iteration.
 
+Continuously, regressing the data we have two coefficients as shown in the diagram. Two-thirds of data is used as training data and one-third of the data is used as test data. We have training and test errors as shown below. The test error is almost similar to training error rate which implies that we attained a suitable model for classifying our data aptly.
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/linear.PNG)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/testtra1_in.PNG)
