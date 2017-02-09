@@ -29,6 +29,8 @@ Continuously, regressing the data we have two coefficients as shown in the diagr
 
 ## Description
 
+This is finding the model using K-Means clustering and here we take the datasets and find the centroids for the data points. Basing on the distance of each point from the centroids chosen we classify the points into clusters. The 
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/kmeans.png)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/input3.PNG)
