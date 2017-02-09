@@ -85,6 +85,12 @@ This is summary of the mainframe 2 output!!
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/summary2.PNG)
 
+### Summary:
+
+The image is an ** illustration** or a **sketch** of **child**ren having **fun** **outdoors** with a 
+beautiful **sky** in the background. One on them is in a wheel**chair**. This feels like it is a 
+**family christmas celebration** in **winter vacation**.
+
 
 
 
