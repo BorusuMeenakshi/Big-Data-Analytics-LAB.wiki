@@ -15,7 +15,7 @@ Write a spark program for the following Machine Learning Tasks. A group of prima
 ## Description
 
 For the given problem we build a linear regression model as follows with two parameters i.e. coefficient of location
-and coefficient of sleeping. 
+and coefficient of activity. So, basing on the coefficient values we iterate the model regressively until you find that the best model which predicts the test data with more precision. The no of iterations are made that many times until where comes a stage where classification matrix of current matrix is equal to classification matrix of previous iteration.
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB3/Documentation/linear.PNG)
 
