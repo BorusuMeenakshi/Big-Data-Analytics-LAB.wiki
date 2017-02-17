@@ -46,7 +46,7 @@ The various categories of the Pokemon image dataset can be seen in the code:
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot5.PNG)
 
-This is the image data set:
+This is the whole image data set:
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot10.PNG)
 
