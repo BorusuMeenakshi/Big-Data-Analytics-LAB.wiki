@@ -13,22 +13,28 @@ Write a spark program for the following Machine Learning Tasks.Create your own d
 #Image Classification using decision tree algorithm and also calculating accuracy of the model obtained and displaying the confusion matrix plotting actual versus observed values. 
  
 ## Description
+First we begin with inputs to the model. There are two kind of inputs for the model, the test set and training set.
 
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot8.PNG)
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot7.PNG)
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot2.PNG)
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot3.PNG)
-
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot4.PNG)
-
+No matter what the data is these are the entities that will be present in the data sets. These are the 10 entities present in the data.
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot5.PNG)
 
+This here is the training data. as we want more accuracy on the test data we need to have an abundance of training data. Hence we have more training data than test data.
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot8.PNG)
+
+These images are the test data.
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot7.PNG)
+
+This is the code for the decision tree. 
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot2.PNG)
+
+The calculations for the histogram data can be seen here.
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot3.PNG)
+
+The categories of the images can be seen in the code.
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot4.PNG)
+
+The following are the operations performed on the data.
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot6.PNG)
-
-
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot9.PNG)
 
