@@ -10,11 +10,13 @@
 
 Write a spark program for the following Machine Learning Tasks.Create your own dataset for Image Classification Problem. Use the workflow as discussed in the Tutorial 4 Session using Decision Tree Algorithm. Report the accuracy and confusion matrix obtained. In  the  Wiki  Page,  include  a  brief  description  of  your  dataset  and  purpose  behind  image  classification problem
 
-#Image Classification using decision tree algorithm and also calculating accuracy of the model obtained and displaying the confusion matrix plotting actual versus observed values. 
+#Image Classification using decision tree algorithm and also calculating the accuracy of the model obtained and displaying the confusion matrix plotting actual versus observed values. 
  
 ## Description
-First we begin with inputs to the model. There are two kind of inputs for the model, the test set and training set.
 
+Here we perform image classification using decision tree algorithm. we provide training samples first to make the algorithm learn about instances and after that, the evolved algorithm is tested by providing test instances. The model which gives the highest accuracy values is the best model fit for the data given.
+
+Here the data that I provided is images of several Pokemon and these Pokemon should be classified correctly. We distribute our whole set of images likewise two-thirds of data is set as training data and the remaining one-third is set as testing data.
 No matter what the data is these are the entities that will be present in the data sets. These are the 10 entities present in the data.
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot6.PNG)
 
