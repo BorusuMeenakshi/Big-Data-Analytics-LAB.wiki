@@ -50,9 +50,12 @@ This is the image data set:
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot10.PNG)
 
-This is how the 
+This is model directory structure and you can see the group of clusters and the histograms for correct and wrong classifications. Everything is recorded well and maintained in this directory:
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot9.PNG)
-This is the confusion matrix obtained. The accuracy of the model is 94%
+
+The final output obtained is the confusion matrix plotted for actual versus observed values. Thus, from this matrix, we can understand how correctly the classifications are made and also in the end after the confusion matrix we can see the accuracy rate for the model:
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot1.PNG)
 
 
