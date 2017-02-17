@@ -46,7 +46,13 @@ The various categories of the Pokemon image dataset can be seen in the code:
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot5.PNG)
 
+This is the image data set:
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot10.PNG)
+
 This is how the 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot9.PNG)
 This is the confusion matrix obtained. The accuracy of the model is 94%
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot1.PNG)
+
+
