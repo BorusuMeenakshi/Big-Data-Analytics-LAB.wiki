@@ -30,20 +30,23 @@ Below images are the test data instances. Based on the training instances the ev
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot7.PNG)
 
-The model learns and tries to correctly classify the instances into their respective classes. The model can classify the instances correctly or wrongly into their respective classes. Histograms are also maintained to know how many records were correctly classified and how many records got wrongly classified. Below are two such cases:
+The model learns and tries to correctly classify the instances into their respective classes. The model can classify the instances correctly or wrongly into their respective classes. Histograms are also maintained to know how many records were correctly classified and how many records got wrongly classified. 
+
+Below are two such cases:
 
 1. Correctly Classifying Pikachu as Pikachu:
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot3.PNG)
 
-2. Wrongly Classifying Pikachu as Bulbasaur
+2. Wrongly Classifying Pikachu as Bulbasaur:
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot4.PNG)
 
-The categories of the images can be seen in the code.
+The various categories of the Pokemon image dataset can be seen in the code:
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot5.PNG)
 
-The following are the operations performed on the data.
+This is how the 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot9.PNG)
 This is the confusion matrix obtained. The accuracy of the model is 94%
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot1.PNG)
