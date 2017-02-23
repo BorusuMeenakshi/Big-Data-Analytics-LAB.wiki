@@ -5,6 +5,8 @@
 # Lab Assignment-5
 
 
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/screenshot11.PNG)
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot6.PNG)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot7.PNG)
