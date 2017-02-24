@@ -12,7 +12,9 @@
 
 # Description
 
-1. Here we perform image classification using decision tree algorithm. we provide training samples first to make the algorithm learn about instances and after that, the evolved algorithm is tested by providing test instances. The model which gives the highest accuracy value is the best model fit for the data given.
+# Question 1
+
+Here we perform image classification using decision tree algorithm. we provide training samples first to make the algorithm learn about instances and after that, the evolved algorithm is tested by providing test instances. The model which gives the highest accuracy value is the best model fit for the data given.
 
 Here the data that I provided is images of several Pokemon and these Pokemon should be classified correctly. We distribute our whole set of images likewise two-thirds of data is set as training data and the remaining one-third is set as testing data.
 
@@ -58,8 +60,16 @@ The final output obtained is the confusion matrix plotted for actual versus obse
 
 
 
+### Question 2
 
-2.
+This is the spark code for image identification.
+
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/1.PNG?raw=true)
+
+This is the code for starting a server. This SimpleServer program initiates a server on the localhost.
+
+![](https://github.com/UdayKiranDora/Big-Data-Analytics-and-Apps/blob/master/Assignment%205/documentation/3.PNG?raw=true)
+
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/superstatic.PNG)
 
