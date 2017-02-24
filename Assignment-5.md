@@ -14,7 +14,7 @@
 
 # Question 1
 
-Here we perform image classification using decision tree algorithm. we provide training samples first to make the algorithm learn about instances and after that, the evolved algorithm is tested by providing test instances. The model which gives the highest accuracy value is the best model fit for the data given.
+Here we perform image classification using Random Forest algorithm. we provide training samples first to make the algorithm learn about instances and after that, the evolved algorithm is tested by providing test instances. The model which gives the highest accuracy value is the best model fit for the data given.
 
 Here the data that I provided is images of several Pokemon and these Pokemon should be classified correctly. We distribute our whole set of images likewise two-thirds of data is set as training data and the remaining one-third is set as testing data.
 
@@ -59,6 +59,7 @@ The final output obtained is the confusion matrix plotted for actual versus obse
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot1.PNG)
 
 ### Question 2
+In this assignment we add a dynamic web page to the application of image classification. The web page displays a few predefined images as an input to the image identification program and the selected image is classified between the three predefined classes. The identification is not always perfect and can be wrong sometimes. Accuracy of the prediction is based on the efficiency of the algorithm and the quality of the image.
 
 This is the spark code for image identification.
 
@@ -85,6 +86,7 @@ Here we see that bag is correctly classified as a bag.
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/output1.PNG)
 
 # Question 3
+The application is a conversational application used for conversing about the summary of the image annotation program done in the tutorial 3. The application is made using API.ai service provided by google. 
 
 Here we create a google assistant using api.ai for summary interaction.
 
