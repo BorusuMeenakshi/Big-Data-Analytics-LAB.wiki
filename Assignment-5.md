@@ -104,7 +104,7 @@ In this page we add annotations for the applictaion
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/annotation%20intent.PNG)
 
-![](https://github.com/BorusuMeenakshi/Big-Data-AnalyticsLAB/blob/master/LAB5/DOCUMENTATION/annotation%20intent._1PNG.PNG)
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/annotation%20intent._1PNG.PNG)
 
 This is the JSON file created.
 
