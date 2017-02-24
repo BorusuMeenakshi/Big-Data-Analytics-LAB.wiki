@@ -58,8 +58,6 @@ The final output obtained is the confusion matrix plotted for actual versus obse
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB4/documentation/screenshot1.PNG)
 
-
-
 ### Question 2
 
 This is the spark code for image identification.
@@ -77,6 +75,7 @@ We initiate the code using superstatic -g
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/jetbrains.PNG)
 
 These are the images that we are classifying using the algorithm. These images are given as the input and are identified by the program.
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/data_1.PNG)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/data_2.PNG)
@@ -90,29 +89,36 @@ Here we see that bag is correctly classified as a bag.
 Here we create a google assistant using api.ai for summary interaction.
 
 This is the intents page used to create intents in api.ai 
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/intents.PNG)
 
 The questions posed by the users are guessed and the prompt reply for the question is given as a input.
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/vid%20summary_1.PNG)
 
 These are the various answers that can be used as a reply.
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/vid%20summary_2.PNG)
 
 In this page we add annotations for the applictaion
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/annotation%20intent.PNG)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-AnalyticsLAB/blob/master/LAB5/DOCUMENTATION/annotation%20intent._1PNG.PNG)
 
 This is the JSON file created.
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/json_1.PNG)
 
 This is the integration page for the application.
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/json_2.PNG)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/actions.PNG)
 
-This is the page testing the applications on its conversational abilities.
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/preview.PNG)
+
+This is the page testing the applications on its conversational abilities.
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB5/DOCUMENTATION/output2.PNG)
 
