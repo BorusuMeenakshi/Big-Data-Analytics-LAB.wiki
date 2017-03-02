@@ -7,6 +7,8 @@
 
 Write a spark program for the following Machine Learning Task. Create   your   own   dataset   for   Image   Classification/Object   Detection   Problem.   Handle   fuzzy classification/object  detection  task  using  at  least  two  classification  algorithms  (e.g.,  Decision  Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.
 
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/doc/data.PNG)
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/0.PNG)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/5.PNG)
@@ -17,7 +19,6 @@ Write a spark program for the following Machine Learning Task. Create   your   o
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/3.jpeg)
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/doc/data.PNG)
 
 
 
