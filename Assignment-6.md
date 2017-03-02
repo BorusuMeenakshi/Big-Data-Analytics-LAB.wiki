@@ -9,11 +9,11 @@ Write a spark program for the following Machine Learning Task. Create   your   o
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/doc/data.PNG)
 
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/0.PNG)
-
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/5.PNG)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/6.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/0.PNG)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/1.jpeg)
 
