@@ -15,6 +15,12 @@ Write a spark program for the following Machine Learning Task. Create   your   o
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/0.PNG)
 
+Write an Android application 
+
+1)Image classification (fuzzy) and object detection through the Spark API  
+
+2)Image classification/object detection using Clarifai API
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/1.jpeg)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/3.jpeg)
