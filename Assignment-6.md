@@ -31,9 +31,15 @@ Write an Android application
 
 2)Image classification/object detection using Clarifai API
 
+This is done using spark API implementation and based on the amount of training data set input is given, the classification algorithm tries to predict in which class the object belongs into. So here we trained the model using two different inputs one is images of caps and the other is bags. In the first image as you can see it predicts correctly cap as cap.
+
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/doc/1.png)
 
+But, as training data was not on the large scale the rate of prediction is low because and thus as you can see in this image a bag is predicted as a cap. So, for more clear and correct prediction we need to supply ample amount of training data. In spite, all of this our model is still good and has a prediction rate of 75%.
+
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/doc/2.png)
+
+This is the output of image classification using Clarifai API. We give input of several images and as you can see annotations and their responding confidence values are displayed. So, tags are more suitable for the picture are displayed first in the list. The output is as shown below:
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/1.jpeg)
 
