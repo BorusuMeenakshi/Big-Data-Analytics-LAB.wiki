@@ -21,6 +21,10 @@ Write an Android application
 
 2)Image classification/object detection using Clarifai API
 
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/doc/1.png)
+
+![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/doc/2.png)
+
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/1.jpeg)
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB6/Documentation/3.jpeg)
