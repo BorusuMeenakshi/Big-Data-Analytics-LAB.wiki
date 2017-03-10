@@ -10,6 +10,8 @@ b.Plot training cost using Matplotlib in python.
 
 c.Implement cross-validation (Optional)In the Wiki Page, include a brief description of your dataset and your approach/results for this task.
 
+# Screenshot
+The Boston dataet is the one chosen as dataset. 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/doc/Capture2.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/doc/Capture4.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/doc/Capture3.PNG?raw=true)
