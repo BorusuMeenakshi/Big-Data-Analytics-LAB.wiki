@@ -15,7 +15,7 @@
 ![](https://github.com/BorusuMeenakshi/NewTest/blob/master/05.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/NewTest/blob/master/06.PNG?raw=true)
 ![](https://github.com/BorusuMeenakshi/NewTest/blob/master/07.PNG?raw=true)
-![](https://github.com/BorusuMeenakshi/NewTest/blob/master/08.PNG?raw=true)
+![](https://github.com/BorusuMeenakshi/NewTest/blob/master/08.jpeg?raw=true)
 ![](https://github.com/BorusuMeenakshi/NewTest/blob/master/09.jpeg?raw=true)
 ![](https://github.com/BorusuMeenakshi/NewTest/blob/master/010.jpeg?raw=true)
 ![](https://github.com/BorusuMeenakshi/NewTest/blob/master/011.jpeg?raw=true)
