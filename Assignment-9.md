@@ -30,4 +30,3 @@ c.(Bonus) conversation Q/A application using Google Conversion API
 
 ![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/8.png)
 
-![](https://github.com/BorusuMeenakshi/ASE_TUTORIAL_LABS/blob/master/LAB10/documentation/9.png)
