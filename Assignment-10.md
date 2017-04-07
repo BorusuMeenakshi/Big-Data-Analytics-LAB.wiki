@@ -12,6 +12,8 @@ b.Visualizations (Tensor Board): training, loss, weights etc. and validation.
 
 c.Report Confusion Matrix for training and validation/testing.In the Wiki Page, include a brief description of your dataset and your approach/results for this task. 
 
+
+
 2. Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features
 
 a.Web application for Visual Question answering 
