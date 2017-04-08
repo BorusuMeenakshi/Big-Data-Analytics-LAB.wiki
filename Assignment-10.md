@@ -47,4 +47,4 @@ c.(Bonus) conversation Q/A application using Google Conversation Action AP
 
 ![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/que2_2.png)
 
-![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/que2_3.png)
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/que2_3.PNG)
