@@ -21,3 +21,30 @@ a.Web application for Visual Question answering
 b.Connect the web application to TensorFlow API 
 
 c.(Bonus) conversation Q/A application using Google Conversation Action AP
+
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/data1.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/data2.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/train1.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/train2.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/train3.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/output_labels.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/ouput1.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/ouput2.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/ouput3.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/ouput4.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/que2_1.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/que2_2.PNG)
+
+![](https://github.com/BorusuMeenakshi/Big-Data-Analytics-LAB/blob/master/LAB10/documentation/que2_3.PNG)
