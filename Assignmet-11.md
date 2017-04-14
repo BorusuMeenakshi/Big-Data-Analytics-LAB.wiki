@@ -11,6 +11,7 @@ a.Generate captions for your own dataset that is not covered in class tutorial u
 
 b.Generate 4 captions for each image. (Beam Search k=4)In the Wiki Page, include a brief description of your dataset and your approach/results for this task. 
 
+
 2.Web based Q and A
 
 a.Develop a web based question and answering system similar to that covered in class. 
