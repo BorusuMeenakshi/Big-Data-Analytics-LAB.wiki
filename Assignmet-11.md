@@ -3,9 +3,7 @@
 # Assignment 10
 ## Question:
 
-1.
-
-TensorFlowProgramming: 
+1.TensorFlowProgramming: 
 
 Write a TensorFlow program for the following Task. 
 
